@@ -1,0 +1,6 @@
+{
+  "name": "DramaMap",
+  "description": "Asian Drama streaming directory, search engine, and multi-platform custom stream link manager.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,31 @@
+@import "tailwindcss";
+
+/* Global Custom Dark Scrollbar */
+html {
+  scroll-behavior: smooth;
+  scrollbar-width: thin;
+  scrollbar-color: #2b3042 #0a0b0e;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0a0b0e;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #2b3042;
+  border-radius: 9999px;
+  border: 2px solid #0a0b0e;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #e50914;
+}
+
+::-webkit-scrollbar-corner {
+  background: #0a0b0e;
+}
